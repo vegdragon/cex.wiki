@@ -2,3 +2,6 @@
 #### [24 points](http://www.cnblogs.com/TenosDoIt/p/3407636.html)
 24p_brutal.cpp
 
+
+# VIM
+[Top 10 things Vi user need to know about Vim](http://www.oualline.com/vim/10/top_10.html)

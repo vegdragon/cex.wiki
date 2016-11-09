@@ -4,4 +4,5 @@
 
 
 # VIM
-[Top 10 things Vi user need to know about Vim](http://www.oualline.com/vim/10/top_10.html)
+#### [Top 10 things Vi user need to know about Vim](http://www.oualline.com/vim/10/top_10.html)
+#### [Vi Vim Tips and Tricks](http://www.thegeekstuff.com/tag/vi-vim-tips-and-tricks/)
